@@ -49,3 +49,12 @@ bd.db
 # They would override fork protection in .git/info/exclude.
 # Config files (metadata.json, config.yaml) are tracked by git by default
 # since no pattern above ignores them.
+
+# Added for bd 1.4.0 embedded Dolt and backup artifacts
+embeddeddolt/
+*.lock
+*.gate.lock*
+backup/
+dolt-server-config.yaml
+http_target.json
+http_local_metadata.json
