@@ -53,5 +53,7 @@
 # - github.org
 # - github.repo
 
+agent.profile: "team-maintainer"
+no-git-ops: false
 sync:
     remote: "git+https://github.com/maphew/autil.git"
